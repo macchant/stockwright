@@ -60,6 +60,10 @@ npm test          # 35 unit tests
 npm run build     # production bundle to dist/
 ```
 
+## Read this next
+
+→ **[How the pipeline thinks](./docs/how-the-pipeline-thinks.md)** — one example brief walked through every stage with real intermediate output. Best read after `npm test` succeeds, so you know the code is honest.
+
 ## Architecture principles
 
 1. **Types are the contract.** Every stage reads and writes a typed artifact — nothing leaks.
