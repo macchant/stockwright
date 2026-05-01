@@ -1,0 +1,25 @@
+{
+  "name": "stockwright",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Microstock production engine — niche → brief → engine routing → 8-layer prompt → compliance gate → metadata → multi-platform export.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc -b --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "autoprefixer": "^10.4.20",
+    "happy-dom": "^16.5.3",
+    "postcss": "^8.5.1",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.7.3",
+    "vite": "^6.0.7",
+    "vitest": "^2.1.8"
+  }
+}
